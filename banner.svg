@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" role="img" aria-label="Sara Miguélez, AI agent builder. A message goes to an agent, the agent calls tools, a human approves, and the task is done.">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.n{fill:#16243f;stroke:#3a4f78;stroke-width:1.5}.l{fill:#eef2fa;font-size:19px;font-weight:600;text-anchor:middle}
+.s{fill:#a9b7d3;font-size:15px;text-anchor:middle}.w{fill:none;stroke:#3a4f78;stroke-width:2}
+.p{fill:none;stroke:#ff9a52;stroke-width:3;stroke-linecap:round;stroke-dasharray:26 600;animation:f 4.5s linear infinite}
+.h{stroke:#ff9a52;stroke-width:2.5}
+@keyframes f{from{stroke-dashoffset:26}to{stroke-dashoffset:-600}}
+@media (prefers-reduced-motion:reduce){.p{animation:none;stroke-dasharray:none;opacity:.5}}
+</style>
+<rect width="1200" height="380" rx="20" fill="#0b1629"/>
+<text x="60" y="92" font-size="54" font-weight="700" fill="#fff">Sara Miguélez</text>
+<text x="60" y="134" font-size="24" fill="#c6d1e6">I build AI agents that use real tools and know when to ask a human.</text>
+<g>
+<path class="w" d="M220 262H310M490 262H580M760 262H850M1030 262H1060"/>
+<path class="p" d="M220 262H1060"/>
+<rect class="n" x="60" y="222" width="160" height="80" rx="14"/><text class="l" x="140" y="257">Message</text><text class="s" x="140" y="281">chat or webhook</text>
+<rect class="n" x="310" y="222" width="180" height="80" rx="14"/><text class="l" x="400" y="257">Agent</text><text class="s" x="400" y="281">LLM + context</text>
+<rect class="n" x="580" y="222" width="180" height="80" rx="14"/><text class="l" x="670" y="257">Tools</text><text class="s" x="670" y="281">APIs, data, MCP</text>
+<rect class="n h" x="850" y="222" width="180" height="80" rx="14"/><text class="l" x="940" y="257">Human check</text><text class="s" x="940" y="281">approve or edit</text>
+<circle cx="1095" cy="262" r="34" fill="#ff9a52"/><path d="M1080 262l11 12 21-24" fill="none" stroke="#0b1629" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</g></svg>
